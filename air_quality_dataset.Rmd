@@ -1,5 +1,5 @@
 ---
-title: "New York Air Quality"
+title: "New York Air Quality Measurements"
 author: "R Workshop"
 date: "Last updated: `r format(Sys.time(), '%B %d, %Y')`"
 output:
@@ -71,7 +71,7 @@ options(
 set.seed(1234)
 #plan(multisession)
 ```
-
+`
 
 
 New York Air Quality Measurements
@@ -83,34 +83,18 @@ New York Air Quality Measurements
 Daily air quality measurements in New York, May to September 1973.
 
 
-## Exercise:  The Air Quality Data Set
-
-A data frame with 154 observations on 6 variables.
-
-
-* [Ozone]numericOzone (ppb)
-* [Solar.R]numericSolar R (lang)
-* [Wind]numericWind (mph)
-* [Temp]numericTemperature (degrees F)
-* [Month]numericMonth (1--12)
-* [Day]numericDay of month (1--31)
-
-
-
-
-
 Usage
 airquality
 
 #### Format
 A data frame with 153 observations on 6 variables.
 
-[,1]OzonenumericOzone (ppb)
-[,2]Solar.RnumericSolar R (lang)
-[,3]WindnumericWind (mph)
-[,4]TempnumericTemperature (degrees F)
-[,5]MonthnumericMonth (1--12)
-[,6]DaynumericDay of month (1--31)
+[,1]	Ozone	numeric	Ozone (ppb)
+[,2]	Solar.R	numeric	Solar R (lang)
+[,3]	Wind	numeric	Wind (mph)
+[,4]	Temp	numeric	Temperature (degrees F)
+[,5]	Month	numeric	Month (1--12)
+[,6]	Day	numeric	Day of month (1--31)
 
 #### Details
 
@@ -129,6 +113,7 @@ A data frame with 153 observations on 6 variables.
 
 ## Data Summary
 
+When you click the **Knit** button a document will be generated that includes both content as well as the output of any embedded R code chunks within the document. You can embed an R code chunk like this:
 
 ```{r airquality}
 summary(airquality)
@@ -148,34 +133,8 @@ You can also embed plots, for example:
 kable(airquality)
 ```
 
+Note that the `echo = FALSE` parameter was added to the code chunk to prevent printing of the R code that generated the plot.
 
-```{r}
-
-tail(airquality)
-help(airquality)
-
-```
-
-
-###{Exercises}
-
-*  For each variable - how many missing values are there?
-*  How may complete cases are there? 
-*  What is the variance of each of the continuous variables?
-*  How many complete cases are there (i.e. no missing values)
-*  If you dont include the "wind" variable, how many complete cases are there?
-
-### Complete Cases 
-For a data frame of $n$ cases, the command \texttt{complete.cases()} returns an $n$ element logical vector.
-
-Logical vectors ( \texttt{TRUE} and \texttt{FALSE} ) can be converted into the corresponding numeric values (1 and 0 respectively) by using the \texttt{as.numeric()} command.
-
-
-```{r}
- X <- c(T,T,F,F,T)
-
- as.numeric(X)
-```
 
 
 
