@@ -1,0 +1,5 @@
+variable,spss_class,description,value_codes
+ID,numeric,,
+diameter,numeric,,
+sample,numeric,,
+trial,character,,

@@ -1,0 +1,7 @@
+variable,spss_class,description,value_codes
+BW,numeric,,
+WL,numeric,,
+WW,numeric,,
+BL,numeric,,
+G,character,,
+Species,character,,

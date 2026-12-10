@@ -1,0 +1,8 @@
+variable,spss_class,description,value_codes
+Make,character,,
+Model,character,,
+MPG,numeric,,
+Weight,numeric,,
+Drive_Ratio,numeric,,
+Horsepower,numeric,,
+Displacement,numeric,,

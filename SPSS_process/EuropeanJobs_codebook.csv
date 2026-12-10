@@ -1,0 +1,11 @@
+variable,spss_class,description,value_codes
+Country,character,,
+Agr,numeric,,
+Min,numeric,,
+Man,numeric,,
+PS,numeric,,
+Con,numeric,,
+SI,numeric,,
+Fin,numeric,,
+SPS,numeric,,
+TC,numeric,,

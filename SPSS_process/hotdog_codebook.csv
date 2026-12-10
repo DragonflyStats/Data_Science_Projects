@@ -1,0 +1,5 @@
+variable,spss_class,description,value_codes
+Type,character,,
+Calories,numeric,,
+Sodium,numeric,,
+Group,numeric,,

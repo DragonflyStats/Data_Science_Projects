@@ -1,0 +1,5 @@
+variable,spss_class,description,value_codes
+dose,numeric,,
+resp,numeric,,
+N,numeric,,
+freq,numeric,,
